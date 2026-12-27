@@ -136,8 +136,9 @@ void ThirdPartyInit(IOExpanderMsg_t * IOExpanderMsg)
 // Notes      : This function is used for testing only and user should update the function
 // 				to be align with the application.
 //-----------------------------------------------------------------------------
-void ThirdParty_ServiceComs(void)
+void ThirdParty_ServiceComs(bool fInit)
 {
+	(void)fInit;
 	static enum
 	{
 		THIRD_PARTY_COM_INIT_STATE = 0,
