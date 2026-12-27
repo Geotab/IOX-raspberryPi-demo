@@ -132,7 +132,8 @@ uint8_t CAN_Init(void)
 //-----------------------------------------------------------------------------
 void CAN_SendMessage(CANMsg_t* pCANMsg)
 {
-	write(mCAN.iSocket, pCANMsg, sizeof(CANMsg_t));
+	ssize_t n = write(mCAN.iSocket, pCANMsg, sizeof(CANMsg_t));
+	(void)n;
 }
 
 // ****************************************************************

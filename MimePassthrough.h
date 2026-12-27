@@ -17,7 +17,7 @@
 //-----------------------------------------------------------------------------
 
 extern void ThirdPartyInit(IOExpanderMsg_t * IOExpanderMsg);
-extern void ThirdParty_ServiceComs(void);
+extern void ThirdParty_ServiceComs(bool fInit);
 extern void ThirdParty_SetTransmissionStatus(bool fTransmissionResult);
 
 #endif /* MIMEPASSTHROUGH_H_ */

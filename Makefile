@@ -1,4 +1,4 @@
-CFLAGS =  -Wall -lang-c-c++-comments  -Wall -g -O -c
+CFLAGS = -Wall -g -O -c
 
 LDFLAGS = -lm
 LIBB = -L ./
